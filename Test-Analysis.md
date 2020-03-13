@@ -12,6 +12,8 @@ You won't see any output until at least 5 test runs have been collected, or the 
 
 ## Configuration
 
+Located in `appsettings.json` in your NUnit.Commander installation folder.
+
 ```
 /// <summary>
 /// True to enable history analysis
