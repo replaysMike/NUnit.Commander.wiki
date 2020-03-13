@@ -1,6 +1,6 @@
 The default configuration, located in `appsettings.json` in your NUnit.Commander installation folder.
 
-```json
+```jsonc
 {
   "ApplicationConfiguration": {
     // true to log final reports to a file
