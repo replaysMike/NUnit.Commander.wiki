@@ -60,3 +60,7 @@
   `--help`                    Display this help screen.
 
   `--version`                 Display version information.
+
+  `--auto-update`             Enable auto-updates of the application. Returns exit code 3 when application is updated.
+
+  `--relaunch`                Enable re-launching of application after an auto-update.
